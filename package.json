@@ -1,0 +1,10 @@
+{
+  "name": "nk-live-studio-dual",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Experimental mobile reporter join and dual-stream starter for Natorer Khonthoshor",
+  "main": "server.js",
+  "scripts": {"start": "node server.js"},
+  "dependencies": {"express": "^4.21.2", "socket.io": "^4.8.1"},
+  "engines": {"node": ">=20"}
+}
